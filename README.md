@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://jamesjulier.github.io/esp32c5-spectrum/#firmware"><b>Flash an ESP32-C5 board</b></a> ·
   <a href="https://github.com/jamesjulier/esp32c5-spectrum"><b>Main esp32c5-spectrum repo</b></a> ·
+  <a href="https://github.com/jamesjulier/esp32c5-spectrum-tab5"><b>Tab5 app</b></a> ·
   <a href="#how-to-use-it">How to use it</a> ·
   <a href="#keyboard-controls">Keyboard controls</a>
 </p>
@@ -42,6 +43,9 @@ It is the native **M5Stack CardputerZero** companion app for
 (or a tiny USB stick like the **LilyGO T-Dongle-C5** or **Seeed XIAO ESP32-C5**) into the
 CardputerZero's side USB port and you get a proper handheld 2.4 GHz and 5 GHz RF spectrum analyser
 with a physical keyboard.
+
+Want a bigger screen? The same board also plugs into an **M5Stack Tab5**: see
+[**esp32c5-spectrum-tab5**](https://github.com/jamesjulier/esp32c5-spectrum-tab5).
 
 It shows **all** the radio energy across 2.4 and 5 GHz, Wi-Fi or not, with the Wi-Fi channels
 marked underneath, so you can see what's actually sharing the air with your network.
